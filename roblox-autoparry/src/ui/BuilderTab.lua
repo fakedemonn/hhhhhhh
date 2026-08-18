@@ -56,19 +56,6 @@ return function(ctx)
 		Log.clear()
 	end)
 
-	local VisualBox = Tabs.Builder:AddLeftGroupbox("Animation Visualizer")
-
-	VisualBox:AddToggle("ShowAnimationVisualizer", {
-		Text = "Show Visualizer",
-		Default = false,
-	}):AddKeyPicker("VisualizerKey", {
-		-- Same default as the parry key on purpose is a bad idea, but F is what
-		-- was asked for. Rebind it here if you parry on F too.
-		Default = "N/A",
-		SyncToggleState = true,
-		Mode = "Toggle",
-		Text = "Visualizer",
-	})
 
 	-- Its own groupbox on purpose: these sliders drive the drawing only. Nothing
 	-- here touches a saved timing until you press Apply, so you can drag them
