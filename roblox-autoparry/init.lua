@@ -59,7 +59,6 @@ local MODULES = {
 	-- ui: Library.lua must come first, it publishes Toggles and Options
 	"src/ui/Library.lua",
 	"src/ui/MainTab.lua",
-	"src/ui/BuilderTab.lua",
 	"src/ui/EffectsTab.lua",
 	"src/ui/LoggerWindow.lua",
 	"src/ui/VisualizerWindow.lua",
